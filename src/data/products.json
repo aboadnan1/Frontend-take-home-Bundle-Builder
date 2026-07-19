@@ -1,0 +1,110 @@
+[
+  {
+    "id": "outdoor-camera",
+    "category": "cameras",
+    "title": "Outdoor Camera",
+    "description": "Weatherproof 4K camera with night vision.",
+    "image": "/assets/outdoor-camera.png",
+    "price": 179,
+    "comparePrice": 229,
+    "badge": "Save 22%",
+    "learnMore": "/learn-more/outdoor-camera",
+    "variants": [
+      {
+        "id": "outdoor-camera-black",
+        "label": "Black",
+        "thumbnail": "/assets/variant-black.png",
+        "price": 179,
+        "quantity": 2
+      },
+      {
+        "id": "outdoor-camera-white",
+        "label": "White",
+        "thumbnail": "/assets/variant-white.png",
+        "price": 179,
+        "quantity": 0
+      }
+    ],
+    "defaultVariant": "outdoor-camera-black"
+  },
+  {
+    "id": "doorbell-camera",
+    "category": "cameras",
+    "title": "Doorbell Camera",
+    "description": "HD doorbell with motion alerts and two-way audio.",
+    "image": "/assets/doorbell-camera.png",
+    "price": 129,
+    "comparePrice": 149,
+    "learnMore": "/learn-more/doorbell-camera",
+    "defaultQuantity": 1
+  },
+  {
+    "id": "indoor-camera",
+    "category": "cameras",
+    "title": "Indoor Camera",
+    "description": "Compact indoor camera with real-time alerts.",
+    "image": "/assets/indoor-camera.png",
+    "price": 99,
+    "badge": "New",
+    "learnMore": "/learn-more/indoor-camera",
+    "defaultQuantity": 0
+  },
+  {
+    "id": "shield-plan",
+    "category": "plan",
+    "title": "Shield Plan",
+    "description": "24/7 monitoring, extended warranty, and priority support.",
+    "price": 29,
+    "comparePrice": 35,
+    "badge": "Best value",
+    "defaultQuantity": 1
+  },
+  {
+    "id": "door-window-sensor",
+    "category": "sensors",
+    "title": "Door & Window Sensor",
+    "description": "Instant alerts when doors or windows are opened.",
+    "image": "/assets/door-window-sensor.png",
+    "price": 19,
+    "comparePrice": 24,
+    "learnMore": "/learn-more/door-window-sensor",
+    "defaultQuantity": 2
+  },
+  {
+    "id": "motion-sensor",
+    "category": "sensors",
+    "title": "Motion Sensor",
+    "description": "Detects movement inside your home with precision.",
+    "image": "/assets/motion-sensor.png",
+    "price": 29,
+    "defaultQuantity": 1
+  },
+  {
+    "id": "glass-break-sensor",
+    "category": "sensors",
+    "title": "Glass Break Sensor",
+    "description": "Built-in sound detection that catches glass shattering.",
+    "image": "/assets/glass-break-sensor.png",
+    "price": 39,
+    "defaultQuantity": 0
+  },
+  {
+    "id": "extended-protection",
+    "category": "accessories",
+    "title": "Extended Protection",
+    "description": "Extra coverage for your system with priority repairs.",
+    "image": "/assets/extended-protection.png",
+    "price": 49,
+    "badge": "Recommended",
+    "defaultQuantity": 1
+  },
+  {
+    "id": "power-adapter",
+    "category": "accessories",
+    "title": "Power Adapter",
+    "description": "Reliable power supply for all your cameras.",
+    "image": "/assets/power-adapter.png",
+    "price": 19,
+    "defaultQuantity": 0
+  }
+]
